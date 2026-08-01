@@ -1,0 +1,51 @@
+{
+  "experiment": "num_queries ablation",
+  "controlled_variables": {
+    "epochs": 50,
+    "seed": 42,
+    "data_split": "data/amorphous_splits"
+  },
+  "ranking_metric": "test_balanced_accuracy",
+  "best_num_queries": 1,
+  "results": [
+    {
+      "num_queries": 1,
+      "epochs": 50,
+      "seed": 42,
+      "best_epoch": 8,
+      "best_val_balanced_accuracy": 1.0,
+      "test_loss": 0.02018631580235489,
+      "test_accuracy": 0.9904761904761905,
+      "test_balanced_accuracy": 0.9864864945411682,
+      "test_recall_unstable": 1.0,
+      "test_recall_stable": 0.9729729890823364,
+      "elapsed_seconds": 124.9131258999987
+    },
+    {
+      "num_queries": 2,
+      "epochs": 50,
+      "seed": 42,
+      "best_epoch": 5,
+      "best_val_balanced_accuracy": 1.0,
+      "test_loss": 0.038807144891914155,
+      "test_accuracy": 0.9809523809523809,
+      "test_balanced_accuracy": 0.9729729890823364,
+      "test_recall_unstable": 1.0,
+      "test_recall_stable": 0.9459459185600281,
+      "elapsed_seconds": 103.4353288000002
+    },
+    {
+      "num_queries": 3,
+      "epochs": 50,
+      "seed": 42,
+      "best_epoch": 6,
+      "best_val_balanced_accuracy": 1.0,
+      "test_loss": 0.06093116224787774,
+      "test_accuracy": 0.9809523809523809,
+      "test_balanced_accuracy": 0.9729729890823364,
+      "test_recall_unstable": 1.0,
+      "test_recall_stable": 0.9459459185600281,
+      "elapsed_seconds": 100.68538769999941
+    }
+  ]
+}
