@@ -1,0 +1,13 @@
+# [tongtong] 22:39 修改 Git 忽略规则，排除数据、训练结果、CUDA 构建产物和 Python 缓存。
+
+/AmorphousData/
+/data/amorphous_patches/
+/data/amorphous_features/
+/data/amorphous_merged_features/
+/data/amorphous_splits/
+/models/ops/build/
+/models/ops/*.pyd
+__pycache__/
+*.pyc
+/results/
+/expand_exp/
